@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "593702637134",
+    "project_id": "sip-and-style-a5012",
+    "storage_bucket": "sip-and-style-a5012.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:593702637134:android:e52601556860c2bf7d7d1f",
+        "android_client_info": {
+          "package_name": "com.example.sip_and_style"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWi53RJiCkWIh5p-5WiY2c3f0yM1-sAD4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

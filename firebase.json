@@ -1,0 +1,23 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "sip-and-style-a5012",
+                    "appId": "1:593702637134:android:e52601556860c2bf7d7d1f",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "sip-and-style-a5012",
+                    "configurations": {
+                        "android": "1:593702637134:android:e52601556860c2bf7d7d1f",
+                        "ios": "1:593702637134:ios:84477b59652d875a7d7d1f",
+                        "web": "1:593702637134:web:386fba7d5efe5e977d7d1f"
+                    }
+                }
+            }
+        }
+    }
+}
